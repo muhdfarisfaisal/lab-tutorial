@@ -31,3 +31,4 @@ C:\AI_SDLC_Labs\Lab02Api\obj\Debug\net10.0\refint\Lab02Api.dll
 C:\AI_SDLC_Labs\Lab02Api\obj\Debug\net10.0\Lab02Api.pdb
 C:\AI_SDLC_Labs\Lab02Api\obj\Debug\net10.0\Lab02Api.genruntimeconfig.cache
 C:\AI_SDLC_Labs\Lab02Api\obj\Debug\net10.0\ref\Lab02Api.dll
+C:\AI_SDLC_Labs\Lab02Api\obj\Debug\net10.0\Lab02Api.sourcelink.json
